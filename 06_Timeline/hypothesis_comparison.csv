@@ -1,0 +1,10 @@
+Evidence item,H1 Accidental deletion,H2 Legitimate transfer,H3 Unauthorized disclosure
+Archive copied with cp to USB before deletion (E: bash_history + atime),Inconsistent,Neutral,Consistent
+USB serial 60A44C3F... not in approved media register (EX-03a),Neutral,Inconsistent,Consistent
+No transfer approval for 24 Nov; full-archive request DT-2026-033 was declined (EX-03b),Neutral,Inconsistent,Consistent
+Upload of ~archive-sized data to external dropzone-share.example (EX-02),Inconsistent,Inconsistent (not an approved channel),Consistent
+Share page title names ProjectHelios_Archive.zip (places.sqlite),Inconsistent,Inconsistent,Consistent
+"Deletion by explicit 'rm -f' minutes after upload, no Trash use",Weakly consistent at most,Neutral,Consistent
+recently-used.xbel deliberately removed,Inconsistent,Inconsistent,Consistent
+Approved channel (cron rsync to research-share) worked normally the same hour,Neutral,Inconsistent (approved route was available),Consistent
+Overall assessment,Not supported,Not supported,Supported (moderate-high confidence)
