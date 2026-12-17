@@ -1,0 +1,21 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: mactime -b /tmp/bodyfile.txt -z UTC -y 2026-11-24..2026-11-25
+# ---------------------------------------------------------------
+2026-11-24T08:40:12Z     4096 m.c. d/drwxr-xr-x 0        0        52       /var/log
+2026-11-24T08:47:49Z      578 .a.. r/rrw-r--r-- 1000     1000     23       /home/labuser/.bash_history
+2026-11-24T09:13:57Z     4096 .a.. d/drwxr-xr-x 1000     1000     43       /home/labuser/Projects/Helios
+2026-11-24T09:14:52Z        0 .a.. r/rrw-r--r-- 1000     1000     44       /home/labuser/Projects/Helios/ProjectHelios_Archive.zip (deleted)
+2026-11-24T09:16:07Z        0 ma.. r/rrw-r--r-- 1000     1000     27       /home/labuser/.local/share/recently-used.xbel (deleted)
+2026-11-24T09:19:35Z    12288 .a.. r/rrw-r--r-- 1000     1000     32       /home/labuser/.mozilla/firefox/x7k2m9qa.default-release/places.sqlite
+2026-11-24T09:19:40Z    12288 m.c. r/rrw-r--r-- 1000     1000     32       /home/labuser/.mozilla/firefox/x7k2m9qa.default-release/places.sqlite
+2026-11-24T09:22:49Z     4096 m.c. d/drwxr-xr-x 1000     1000     43       /home/labuser/Projects/Helios
+                            0 ..c. r/rrw-r--r-- 1000     1000     44       /home/labuser/Projects/Helios/ProjectHelios_Archive.zip (deleted)
+2026-11-24T09:22:56Z     4096 m.c. d/drwxr-xr-x 1000     1000     26       /home/labuser/.local/share
+                            0 ..c. r/rrw-r--r-- 1000     1000     27       /home/labuser/.local/share/recently-used.xbel (deleted)
+2026-11-24T09:23:18Z     4096 m.c. d/drwxr-xr-x 1000     1000     50       /media/labuser
+2026-11-24T09:24:17Z     1390 macb r/rrw-r--r-- 0        0        54       /var/log/kern.log
+2026-11-24T09:24:31Z      578 m.c. r/rrw-r--r-- 1000     1000     23       /home/labuser/.bash_history
+2026-11-24T09:26:37Z     1262 macb r/rrw-r--r-- 0        0        53       /var/log/auth.log
+2026-11-24T09:27:17Z     3389 macb r/rrw-r--r-- 0        0        55       /var/log/syslog
+# exit status: 0

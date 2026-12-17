@@ -1,0 +1,23 @@
+# Case CCP-DF-2026-01 | Clock offset of LAB-WS07 measured against NETSENSOR-02 (NTP-synced reference)
+# offset = workstation-recorded time (converted to UTC) - sensor time (UTC)
+
+A1  Hourly cron rsync to research-share
+    workstation: EX-01-A2 syslog CRON line                2026-11-24T14:00:01.112000+05:00  (= 2026-11-24 09:00:01.112 UTC)
+    sensor:      EX-02 first SSH SYN to 10.20.1.10:22     2026-11-24 08:53:14.310 UTC (frame 4)
+    offset:      +406.802 s   note: Cron logs when the job starts; the SSH SYN follows a fraction of a second later, so this value is a slight under-estimate.
+
+A2  DHCP renewal, transaction id 0x3a7f21c4
+    workstation: EX-01-A2 syslog dhclient DHCPREQUEST     2026-11-24T14:05:03.501000+05:00  (= 2026-11-24 09:05:03.501 UTC)
+    sensor:      EX-02 DHCP Request xid 0x3a7f21c4        2026-11-24 08:58:16.503 UTC (frame 29)
+    offset:      +406.998 s   note: Same packet seen at both ends (unique xid); best anchor.
+
+A3  Firefox navigation to dropzone-share.example
+    workstation: EX-01-A5 places.sqlite visit_date        2026-11-24T09:19:06.004000+00:00  (= 2026-11-24 09:19:06.004 UTC)
+    sensor:      EX-02 DNS query for dropzone-share.example 2026-11-24 09:12:19.151 UTC (frame 98)
+    offset:      +406.853 s   note: Visit is stamped at navigation start, just before the DNS lookup; slight under-estimate.
+
+Spread between anchors: 0.196 s
+Adopted correction: workstation clock is AHEAD by 407 s (6 min 47 s).
+Stated uncertainty: +/- 1 s (covers anchor spread and log precision).
+Normalization rule: true_UTC = workstation_time_in_UTC - 407 s. Sensor (EX-02) times are used unchanged.
+Cause supported by evidence: timesyncd cannot reach 10.20.1.1:123 (syslog timeouts; EX-02 shows NTP requests with zero replies).
