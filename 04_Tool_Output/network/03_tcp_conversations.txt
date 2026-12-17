@@ -1,0 +1,15 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -q -z conv,tcp
+# ---------------------------------------------------------------
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+10.20.30.45:51544          <-> 203.0.113.50:443               920 151 kB       1729 2532 kB      2649 2684 kB    1307.772000000        60.8325
+10.20.30.45:50211          <-> 198.51.100.20:443               40 52 kB          24 2332 bytes      64 55 kB       668.730000000         2.5045
+10.20.30.45:50377          <-> 198.51.100.20:443               22 25 kB          15 1846 bytes      37 27 kB      2434.310000000         2.5045
+10.20.30.45:41822          <-> 10.20.1.10:22                   12 7988 bytes      13 5942 bytes      25 13 kB       162.910000000         2.5945
+================================================================================
+# exit status: 0

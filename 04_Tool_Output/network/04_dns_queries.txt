@@ -1,0 +1,14 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:43   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -t ud -Y 'dns' -T fields -e frame.number -e frame.time_epoch -e _ws.col.Time -e ip.src -e dns.flags.response -e dns.qry.name -e dns.a -E header=y -E separator=,
+# ---------------------------------------------------------------
+frame.number,frame.time_epoch,_ws.col.cls_time,ip.src,dns.flags.response,dns.qry.name,dns.a
+2,1795510394.290000000,2026-11-24 08:53:14.290000,10.20.30.45,False,research-share.lab.internal,
+3,1795510394.292100000,2026-11-24 08:53:14.292100,10.20.1.53,True,research-share.lab.internal,10.20.1.10
+31,1795510900.120000000,2026-11-24 09:01:40.120000,10.20.30.45,False,journals.example.org,
+32,1795510900.122100000,2026-11-24 09:01:40.122100,10.20.1.53,True,journals.example.org,198.51.100.20
+98,1795511539.151000000,2026-11-24 09:12:19.151000,10.20.30.45,False,dropzone-share.example,
+99,1795511539.153100000,2026-11-24 09:12:19.153100,10.20.1.53,True,dropzone-share.example,203.0.113.50
+2750,1795512665.700000000,2026-11-24 09:31:05.700000,10.20.30.45,False,journals.example.org,
+2751,1795512665.702100000,2026-11-24 09:31:05.702100,10.20.1.53,True,journals.example.org,198.51.100.20
+# exit status: 0

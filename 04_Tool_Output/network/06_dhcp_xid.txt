@@ -1,0 +1,8 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:43   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -t ud -Y 'dhcp' -T fields -e frame.number -e _ws.col.Time -e frame.time_epoch -e ip.src -e ip.dst -e dhcp.id -e dhcp.option.dhcp -E header=y -E separator=,
+# ---------------------------------------------------------------
+frame.number,_ws.col.cls_time,frame.time_epoch,ip.src,ip.dst,dhcp.id,dhcp.option.dhcp
+29,2026-11-24 08:58:16.503000,1795510696.503000000,10.20.30.45,10.20.30.1,0x3a7f21c4,3
+30,2026-11-24 08:58:16.509000,1795510696.509000000,10.20.30.1,10.20.30.45,0x3a7f21c4,5
+# exit status: 0

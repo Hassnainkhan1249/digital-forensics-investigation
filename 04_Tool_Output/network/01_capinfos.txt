@@ -1,0 +1,11 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: capinfos -a -e -c -d -u 03_Evidence/working/EX-02-W_netsensor_working.pcap
+# ---------------------------------------------------------------
+File name:           03_Evidence/working/EX-02-W_netsensor_working.pcap
+Number of packets:   2788
+Data size:           2782 kB
+Capture duration:    2436.814500 seconds
+First packet time:   2026-11-24 08:50:31.400000
+Last packet time:    2026-11-24 09:31:08.214500
+# exit status: 0

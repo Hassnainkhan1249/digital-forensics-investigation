@@ -1,0 +1,9 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:43   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -t ud -Y 'tls.handshake.type==1' -T fields -e frame.number -e _ws.col.Time -e ip.dst -e tcp.stream -e tls.handshake.extensions_server_name -E header=y -E separator=,
+# ---------------------------------------------------------------
+frame.number,_ws.col.cls_time,ip.dst,tcp.stream,tls.handshake.extensions_server_name
+36,2026-11-24 09:01:40.151000,198.51.100.20,1,journals.example.org
+103,2026-11-24 09:12:19.204000,203.0.113.50,2,dropzone-share.example
+2755,2026-11-24 09:31:05.731000,198.51.100.20,3,journals.example.org
+# exit status: 0

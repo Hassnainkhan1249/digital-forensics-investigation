@@ -1,0 +1,7 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:44   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -t ud -Y 'tcp.port==22 and tcp.flags.syn==1 and tcp.flags.ack==0' -T fields -e frame.number -e _ws.col.Time -e frame.time_epoch -e ip.dst -e tcp.dstport -E header=y -E separator=,
+# ---------------------------------------------------------------
+frame.number,_ws.col.cls_time,frame.time_epoch,ip.dst,tcp.dstport
+4,2026-11-24 08:53:14.310000,1795510394.310000000,10.20.1.10,22
+# exit status: 0

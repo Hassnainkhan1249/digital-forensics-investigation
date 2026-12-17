@@ -1,0 +1,7 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:46   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -Y 'ip.src==10.20.30.45 && !(ip.dst==10.20.0.0/16)' -T fields -e ip.dst | sort | uniq -c | sort -rn
+# ---------------------------------------------------------------
+   1729 203.0.113.50
+     39 198.51.100.20
+# exit status: 0

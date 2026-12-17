@@ -1,0 +1,17 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:45   Host: isolated forensic lab VM
+# Command: echo 'TCP stream 2 (10.20.30.45 -> 203.0.113.50:443, SNI dropzone-share.example)'; tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -q -z conv,tcp,tcp.stream==2; echo; echo -n 'Client->server TCP payload bytes: '; tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -Y 'tcp.stream==2 && ip.src==10.20.30.45' -T fields -e tcp.len 2>/dev/null | awk '{s+=$1} END{print s}'; echo -n 'Server->client TCP payload bytes: '; tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -Y 'tcp.stream==2 && ip.src==203.0.113.50' -T fields -e tcp.len 2>/dev/null | awk '{s+=$1} END{print s}'; echo -n 'Client TLS application-data record bytes: '; tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -Y 'tcp.stream==2 && ip.src==10.20.30.45' -T fields -e tls.record.length -e tls.record.content_type 2>/dev/null | awk -F'\t' '{n=split($1,l,","); split($2,c,","); for(i=1;i<=n;i++) if(c[i]==23) s+=l[i]} END{print s}'
+# ---------------------------------------------------------------
+TCP stream 2 (10.20.30.45 -> 203.0.113.50:443, SNI dropzone-share.example)
+================================================================================
+TCP Conversations
+Filter:tcp.stream==2
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+10.20.30.45:51544          <-> 203.0.113.50:443               920 151 kB       1729 2532 kB      2649 2684 kB    1307.772000000        60.8325
+================================================================================
+
+Client->server TCP payload bytes: 2438964
+Server->client TCP payload bytes: 102271
+Client TLS application-data record bytes: 2438093
+# exit status: 0

@@ -1,0 +1,12 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:44   Host: isolated forensic lab VM
+# Command: tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -t ud -Y 'ntp' -T fields -e frame.number -e _ws.col.Time -e ip.src -e ip.dst -e ntp.flags.mode -E header=y -E separator=,; echo; echo 'Replies from 10.20.1.1:'; tshark -r 03_Evidence/working/EX-02-W_netsensor_working.pcap -Y 'ntp and ip.src==10.20.1.1' | wc -l
+# ---------------------------------------------------------------
+frame.number,_ws.col.cls_time,ip.src,ip.dst,ntp.flags.mode
+1,2026-11-24 08:50:31.400000,10.20.30.45,10.20.1.1,3
+97,2026-11-24 09:07:31.400000,10.20.30.45,10.20.1.1,3
+2749,2026-11-24 09:24:31.400000,10.20.30.45,10.20.1.1,3
+
+Replies from 10.20.1.1:
+0
+# exit status: 0
