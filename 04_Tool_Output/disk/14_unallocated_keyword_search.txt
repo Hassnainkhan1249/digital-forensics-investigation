@@ -1,0 +1,7 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:41   Host: isolated forensic lab VM
+# Command: grep -a -b -o 'file:///media/labuser/KINGSTON/[A-Za-z0-9_.]*' /tmp/EX-01-W_unalloc.blkls; grep -a -b -o '<xbel version' /tmp/EX-01-W_unalloc.blkls
+# ---------------------------------------------------------------
+724:file:///media/labuser/KINGSTON/ProjectHelios_Archive.zip
+39:<xbel version
+# exit status: 0

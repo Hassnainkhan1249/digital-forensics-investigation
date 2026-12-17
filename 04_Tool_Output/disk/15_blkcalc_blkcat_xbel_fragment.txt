@@ -1,0 +1,27 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:41   Host: isolated forensic lab VM
+# Command: echo 'Byte offset in unallocated extract: 0 -> unallocated unit 0'; blkcalc -o 2048 -u 0 03_Evidence/working/EX-01-W_LAB-WS07_working.dd; blkstat -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd 2580; echo; blkcat -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd 2580 | tr -d '\000'
+# ---------------------------------------------------------------
+Byte offset in unallocated extract: 0 -> unallocated unit 0
+2580
+Fragment: 2580
+Not Allocated
+Group: 0
+
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/labuser/Documents/Lab/meeting_notes_2026-11-18.txt" added="2026-11-18T05:10:47.000Z" modified="2026-11-18T05:10:47.000Z" visited="2026-11-18T05:10:47.000Z">
+    <info><metadata owner="http://freedesktop.org"><mime:mime-type type="text/plain"/>
+      <bookmark:applications><bookmark:application name="Text Editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-11-18T05:10:47.000Z" count="1"/></bookmark:applications>
+    </metadata></info>
+  </bookmark>
+  <bookmark href="file:///media/labuser/KINGSTON/ProjectHelios_Archive.zip" added="2026-11-24T09:16:07.512Z" modified="2026-11-24T09:16:07.512Z" visited="2026-11-24T09:16:07.512Z">
+    <info><metadata owner="http://freedesktop.org"><mime:mime-type type="application/zip"/>
+      <bookmark:applications><bookmark:application name="org.gnome.FileRoller" exec="&apos;file-roller %u&apos;" modified="2026-11-24T09:16:07.512Z" count="1"/></bookmark:applications>
+    </metadata></info>
+  </bookmark>
+</xbel>
+# exit status: 0

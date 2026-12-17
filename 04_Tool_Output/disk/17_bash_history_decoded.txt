@@ -1,0 +1,18 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A1 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: awk '/^#[0-9]+$/{ts=substr($0,2); next} {cmd="date -u -d @" ts " +%F_%T"; cmd | getline d; close(cmd); printf "%s  epoch=%s  ws_utc=%s  %s\n", NR/2, ts, d, $0}' 05_Recovered_and_Extracted/extracted/EX-01-A1_bash_history.txt
+# ---------------------------------------------------------------
+1  epoch=1795256358  ws_utc=2026-11-21_10:19:18  cd ~/Projects/Helios && python3 src/helios_model.py
+2  epoch=1795256449  ws_utc=2026-11-21_10:20:49  git status
+3  epoch=1795417317  ws_utc=2026-11-23_07:01:57  ls ~/Downloads
+4  epoch=1795417531  ws_utc=2026-11-23_07:05:31  rsync -a ~/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/
+5  epoch=1795511637  ws_utc=2026-11-24_09:13:57  ls -la ~/Projects/Helios/
+6  epoch=1795511652  ws_utc=2026-11-24_09:14:12  lsblk
+7  epoch=1795511692  ws_utc=2026-11-24_09:14:52  cp ~/Projects/Helios/ProjectHelios_Archive.zip /media/labuser/KINGSTON/
+8  epoch=1795511727  ws_utc=2026-11-24_09:15:27  sync
+9  epoch=1795511739  ws_utc=2026-11-24_09:15:39  ls -la /media/labuser/KINGSTON/
+10  epoch=1795512169  ws_utc=2026-11-24_09:22:49  rm -f ~/Projects/Helios/ProjectHelios_Archive.zip
+11  epoch=1795512176  ws_utc=2026-11-24_09:22:56  rm -f ~/.local/share/recently-used.xbel
+12  epoch=1795512198  ws_utc=2026-11-24_09:23:18  udisksctl unmount -b /dev/sdb1
+13  epoch=1795512271  ws_utc=2026-11-24_09:24:31  exit
+# exit status: 0

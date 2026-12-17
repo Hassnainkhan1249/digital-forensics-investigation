@@ -1,0 +1,25 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A6..A10 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: for f in 05_Recovered_and_Extracted/extracted/EX-01-A6_crontab_labuser.txt 05_Recovered_and_Extracted/extracted/EX-01-A7_timesyncd.conf.txt 05_Recovered_and_Extracted/extracted/EX-01-A8_timezone.txt 05_Recovered_and_Extracted/extracted/EX-01-A9_passwd.txt 05_Recovered_and_Extracted/extracted/EX-01-A10_bashrc.txt; do echo "== $f"; cat $f; done
+# ---------------------------------------------------------------
+== 05_Recovered_and_Extracted/extracted/EX-01-A6_crontab_labuser.txt
+# m h dom mon dow command
+0 * * * * rsync -a /home/labuser/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/ >/dev/null 2>&1
+== 05_Recovered_and_Extracted/extracted/EX-01-A7_timesyncd.conf.txt
+[Time]
+NTP=10.20.1.1
+FallbackNTP=
+== 05_Recovered_and_Extracted/extracted/EX-01-A8_timezone.txt
+Asia/Karachi
+== 05_Recovered_and_Extracted/extracted/EX-01-A9_passwd.txt
+root:x:0:0:root:/root:/bin/bash
+syslog:x:102:104::/nonexistent:/usr/sbin/nologin
+labuser:x:1000:1000:Shared Lab Account (Helios),,,:/home/labuser:/bin/bash
+== 05_Recovered_and_Extracted/extracted/EX-01-A10_bashrc.txt
+# ~/.bashrc (shared lab account)
+HISTCONTROL=ignoredups
+shopt -s histappend
+HISTSIZE=5000
+HISTFILESIZE=10000
+export HISTTIMEFORMAT='%F %T '
+# exit status: 0

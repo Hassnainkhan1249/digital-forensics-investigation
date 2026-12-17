@@ -1,0 +1,18 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A2 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: grep -n -E 'CRON|dhclient|timesyncd' 05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt
+# ---------------------------------------------------------------
+2:2026-11-24T13:40:21.000000+05:00 lab-ws07 systemd-timesyncd[612]: Network configuration changed, trying to establish connection.
+3:2026-11-24T13:40:24.000000+05:00 lab-ws07 dhclient[701]: DHCPREQUEST for 10.20.30.45 on enp3s0 to 255.255.255.255 port 67 (xid=0x51c09e12)
+4:2026-11-24T13:40:24.020000+05:00 lab-ws07 dhclient[701]: DHCPACK of 10.20.30.45 from 10.20.30.1 (xid=0x51c09e12)
+5:2026-11-24T13:40:24.030000+05:00 lab-ws07 dhclient[701]: bound to 10.20.30.45 -- renewal in 1490 seconds.
+6:2026-11-24T13:40:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+7:2026-11-24T13:57:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+8:2026-11-24T14:00:01.112000+05:00 lab-ws07 CRON[2741]: (labuser) CMD (rsync -a /home/labuser/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/ >/dev/null 2>&1)
+9:2026-11-24T14:05:03.501000+05:00 lab-ws07 dhclient[701]: DHCPREQUEST for 10.20.30.45 on enp3s0 to 10.20.30.1 port 67 (xid=0x3a7f21c4)
+10:2026-11-24T14:05:03.509000+05:00 lab-ws07 dhclient[701]: DHCPACK of 10.20.30.45 from 10.20.30.1 (xid=0x3a7f21c4)
+11:2026-11-24T14:05:03.510000+05:00 lab-ws07 dhclient[701]: bound to 10.20.30.45 -- renewal in 1512 seconds.
+26:2026-11-24T14:14:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+29:2026-11-24T14:27:17.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+30:2026-11-24T14:31:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+# exit status: 0

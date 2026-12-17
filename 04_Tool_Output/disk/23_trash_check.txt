@@ -1,0 +1,8 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: fls -r -p -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd | grep -i -E 'Trash|\.local/share' || true; echo '=> No Trash folder entries: deletion did not go through the desktop Trash.'
+# ---------------------------------------------------------------
+d/d 26:	home/labuser/.local/share
+r/r * 27:	home/labuser/.local/share/recently-used.xbel
+=> No Trash folder entries: deletion did not go through the desktop Trash.
+# exit status: 0

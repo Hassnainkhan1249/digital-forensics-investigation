@@ -1,0 +1,66 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:39   Host: isolated forensic lab VM
+# Command: fsstat -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd
+# ---------------------------------------------------------------
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: Ext4
+Volume Name: LAB-WS07
+Volume ID: 700cdab34122f9e1d4c6b7adec0a75e
+
+Last Written at: 2026-11-25 04:11:58 (UTC)
+Last Checked at: 2025-02-10 06:12:00 (UTC)
+
+Last Mounted at: 2026-11-24 08:40:12 (UTC)
+Unmounted properly
+Last mounted on: /
+
+Source OS: Linux
+Dynamic Structure
+Compat Features: Journal, Ext Attributes, Resize Inode, Dir Index
+InCompat Features: Filetype, Extents, 64bit, Flexible Block Groups, 
+Read Only Compat Features: Sparse Super, Large File, Huge File, Extra Inode Size
+
+Journal ID: 00
+Journal Inode: 8
+
+METADATA INFORMATION
+--------------------------------------------
+Inode Range: 1 - 24321
+Root Directory: 2
+Free Inodes: 24263
+Inode Size: 256
+
+CONTENT INFORMATION
+--------------------------------------------
+Block Groups Per Flex Group: 16
+Block Range: 0 - 24319
+Block Size: 4096
+Free Blocks: 21707
+
+BLOCK GROUP INFORMATION
+--------------------------------------------
+Number of Block Groups: 1
+Inodes per group: 24320
+Blocks per group: 32768
+
+Group: 0:
+  Block Group Flags: [INODE_ZEROED, ]
+  Inode Range: 1 - 24320
+  Block Range: 0 - 24319
+  Layout:
+    Super Block: 0 - 0
+    Group Descriptor Table: 1 - 1
+    Group Descriptor Growth Blocks: 2 - 12
+    Data bitmap: 13 - 13
+    Inode bitmap: 29 - 29
+    Inode Table: 45 - 1564
+    Uninit Data Bitmaps: 13 - 28
+    Uninit Inode Bitmaps: 29 - 44
+    Uninit Inode Table: 45 - 24364
+    Data Blocks: 24365 - 24319
+  Free Inodes: 24263 (99%)
+  Free Blocks: 21707 (89%)
+  Total Directories: 25
+  Stored Checksum: 0xCEF5
+# exit status: 0

@@ -1,0 +1,33 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A2,A3 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: grep -n -E 'usb 2-1|usb-storage|sdb|udisksd' 05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt 05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt
+# ---------------------------------------------------------------
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:1:2026-11-24T14:13:17.204000+05:00 lab-ws07 kernel: usb 2-1: new SuperSpeed USB device number 5 using xhci_hcd
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:2:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Manufacturer: Kingston
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:3:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:4:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:5:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Product: DataTraveler 3.0
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:6:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: SerialNumber: 60A44C3FAE23F1A0B9C2D7E1
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:7:2026-11-24T14:13:17.238000+05:00 lab-ws07 kernel: usb-storage 2-1:1.0: USB Mass Storage device detected
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:8:2026-11-24T14:13:17.239000+05:00 lab-ws07 kernel: scsi host6: usb-storage 2-1:1.0
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:10:2026-11-24T14:13:18.266000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] 60620800 512-byte logical blocks: (31.0 GB/28.9 GiB)
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:11:2026-11-24T14:13:18.267000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Write Protect is off
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:12:2026-11-24T14:13:18.292000+05:00 lab-ws07 kernel:  sdb: sdb1
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:13:2026-11-24T14:13:18.293000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Attached SCSI removable disk
+05_Recovered_and_Extracted/extracted/EX-01-A3_kern.log.txt:14:2026-11-24T14:24:17.551000+05:00 lab-ws07 kernel: usb 2-1: USB disconnect, device number 5
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:12:2026-11-24T14:13:17.204000+05:00 lab-ws07 kernel: usb 2-1: new SuperSpeed USB device number 5 using xhci_hcd
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:13:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Manufacturer: Kingston
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:14:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:15:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:16:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Product: DataTraveler 3.0
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:17:2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: SerialNumber: 60A44C3FAE23F1A0B9C2D7E1
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:18:2026-11-24T14:13:17.238000+05:00 lab-ws07 kernel: usb-storage 2-1:1.0: USB Mass Storage device detected
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:19:2026-11-24T14:13:17.239000+05:00 lab-ws07 kernel: scsi host6: usb-storage 2-1:1.0
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:21:2026-11-24T14:13:18.266000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] 60620800 512-byte logical blocks: (31.0 GB/28.9 GiB)
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:22:2026-11-24T14:13:18.267000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Write Protect is off
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:23:2026-11-24T14:13:18.292000+05:00 lab-ws07 kernel:  sdb: sdb1
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:24:2026-11-24T14:13:18.293000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Attached SCSI removable disk
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:25:2026-11-24T14:13:19.118000+05:00 lab-ws07 udisksd[905]: Mounted /dev/sdb1 at /media/labuser/KINGSTON on behalf of uid 1000
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:27:2026-11-24T14:23:18.400000+05:00 lab-ws07 udisksd[905]: Unmounted /dev/sdb1 on behalf of uid 1000
+05_Recovered_and_Extracted/extracted/EX-01-A2_syslog.txt:28:2026-11-24T14:24:17.551000+05:00 lab-ws07 kernel: usb 2-1: USB disconnect, device number 5
+# exit status: 0

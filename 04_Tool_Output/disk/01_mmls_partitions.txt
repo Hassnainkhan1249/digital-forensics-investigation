@@ -1,0 +1,13 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:39   Host: isolated forensic lab VM
+# Command: mmls 03_Evidence/working/EX-01-W_LAB-WS07_working.dd
+# ---------------------------------------------------------------
+DOS Partition Table
+Offset Sector: 0
+Units are in 512-byte sectors
+
+      Slot      Start        End          Length       Description
+000:  Meta      0000000000   0000000000   0000000001   Primary Table (#0)
+001:  -------   0000000000   0000002047   0000002048   Unallocated
+002:  000:000   0000002048   0000196607   0000194560   Linux (0x83)
+# exit status: 0

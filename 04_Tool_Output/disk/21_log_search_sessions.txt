@@ -1,0 +1,15 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A4 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: cat -n 05_Recovered_and_Extracted/extracted/EX-01-A4_auth.log.txt
+# ---------------------------------------------------------------
+     1	2026-11-21T15:05:27.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+     2	2026-11-21T18:36:52.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+     3	2026-11-22T09:16:59.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+     4	2026-11-22T12:51:18.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+     5	2026-11-23T11:56:42.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+     6	2026-11-23T16:09:05.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+     7	2026-11-24T13:47:49.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+     8	2026-11-24T13:47:49.200000+05:00 lab-ws07 systemd-logind[598]: New session 3 of user labuser.
+     9	2026-11-24T14:26:37.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+    10	2026-11-24T14:26:37.100000+05:00 lab-ws07 systemd-logind[598]: Session 3 logged out. Waiting for processes to exit.
+# exit status: 0

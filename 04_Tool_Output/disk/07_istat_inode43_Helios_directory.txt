@@ -1,0 +1,23 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:39   Host: isolated forensic lab VM
+# Command: istat -z UTC -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd 43
+# ---------------------------------------------------------------
+inode: 43
+Allocated
+Group: 0
+Generation Id: 0
+uid / gid: 1000 / 1000
+mode: drwxr-xr-x
+Flags: Extents, 
+size: 4096
+num of links: 3
+
+Inode Times:
+Accessed:	2026-11-24 09:13:57.000000000 (UTC)
+File Modified:	2026-11-24 09:22:49.000000000 (UTC)
+Inode Modified:	2026-11-24 09:22:49.000000000 (UTC)
+File Created:	2025-02-10 06:12:00.000000000 (UTC)
+
+Direct Blocks:
+2598 
+# exit status: 0

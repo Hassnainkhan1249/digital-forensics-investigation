@@ -1,0 +1,262 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-R1 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:40   Host: isolated forensic lab VM
+# Command: exiftool -G1 -a -s 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip 05_Recovered_and_Extracted/recovered/EX-01-R1_contents/Helios/docs/*
+# ---------------------------------------------------------------
+======== 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip
+[ExifTool]      ExifToolVersion                 : 12.76
+[System]        FileName                        : EX-01-R1_carved_00000008.zip
+[System]        Directory                       : 05_Recovered_and_Extracted/recovered
+[System]        FileSize                        : 2.4 MB
+[System]        FileModifyDate                  : 2026:12:16 18:14:40+00:00
+[System]        FileAccessDate                  : 2026:12:16 18:14:40+00:00
+[System]        FileInodeChangeDate             : 2026:12:16 18:14:40+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : ZIP
+[File]          FileTypeExtension               : zip
+[File]          MIMEType                        : application/zip
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:20 21:30:00
+[ZIP]           ZipCRC                          : 0x85aab2ee
+[ZIP]           ZipCompressedSize               : 210
+[ZIP]           ZipUncompressedSize             : 259
+[ZIP]           ZipFileName                     : Helios/README_CONFIDENTIAL.txt
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : None
+[ZIP]           ZipModifyDate                   : 2026:11:20 21:30:00
+[ZIP]           ZipCRC                          : 0x116ff73b
+[ZIP]           ZipCompressedSize               : 36712
+[ZIP]           ZipUncompressedSize             : 36712
+[ZIP]           ZipFileName                     : Helios/docs/Helios_Design_Specification_v3.docx
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:20 21:30:00
+[ZIP]           ZipCRC                          : 0x6f32130e
+[ZIP]           ZipCompressedSize               : 1272
+[ZIP]           ZipUncompressedSize             : 2121
+[ZIP]           ZipFileName                     : Helios/docs/Helios_Q3_2026_Results.pdf
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:20 21:30:00
+[ZIP]           ZipCRC                          : 0xd02e6a62
+[ZIP]           ZipCompressedSize               : 93616
+[ZIP]           ZipUncompressedSize             : 359937
+[ZIP]           ZipFileName                     : Helios/data/sensor_readings_2026Q3.csv
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : None
+[ZIP]           ZipModifyDate                   : 2026:11:20 21:30:00
+[ZIP]           ZipCRC                          : 0xce22143f
+[ZIP]           ZipCompressedSize               : 2300000
+[ZIP]           ZipUncompressedSize             : 2300000
+[ZIP]           ZipFileName                     : Helios/model/helios_weights_v3.bin
+======== 05_Recovered_and_Extracted/recovered/EX-01-R1_contents/Helios/docs/Helios_Design_Specification_v3.docx
+[ExifTool]      ExifToolVersion                 : 12.76
+[System]        FileName                        : Helios_Design_Specification_v3.docx
+[System]        Directory                       : 05_Recovered_and_Extracted/recovered/EX-01-R1_contents/Helios/docs
+[System]        FileSize                        : 37 kB
+[System]        FileModifyDate                  : 2026:11:20 21:30:00+00:00
+[System]        FileAccessDate                  : 2026:11:20 21:30:00+00:00
+[System]        FileInodeChangeDate             : 2026:12:16 18:14:40+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : DOCX
+[File]          FileTypeExtension               : docx
+[File]          MIMEType                        : application/vnd.openxmlformats-officedocument.wordprocessingml.document
+[File]          PreviewImage                    : (Binary data 8324 bytes, use -b option to extract)
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x91a552ad
+[ZIP]           ZipCompressedSize               : 405
+[ZIP]           ZipUncompressedSize             : 1738
+[ZIP]           ZipFileName                     : [Content_Types].xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x404b2679
+[ZIP]           ZipCompressedSize               : 251
+[ZIP]           ZipUncompressedSize             : 734
+[ZIP]           ZipFileName                     : _rels/.rels
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x978373aa
+[ZIP]           ZipCompressedSize               : 453
+[ZIP]           ZipUncompressedSize             : 861
+[ZIP]           ZipFileName                     : docProps/core.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x17dbdbf4
+[ZIP]           ZipCompressedSize               : 493
+[ZIP]           ZipUncompressedSize             : 1132
+[ZIP]           ZipFileName                     : docProps/app.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x2eff960d
+[ZIP]           ZipCompressedSize               : 775
+[ZIP]           ZipUncompressedSize             : 3946
+[ZIP]           ZipFileName                     : word/document.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x121b806e
+[ZIP]           ZipCompressedSize               : 307
+[ZIP]           ZipUncompressedSize             : 1227
+[ZIP]           ZipFileName                     : word/_rels/document.xml.rels
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x99afd407
+[ZIP]           ZipCompressedSize               : 12061
+[ZIP]           ZipUncompressedSize             : 349458
+[ZIP]           ZipFileName                     : word/styles.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0xd3827960
+[ZIP]           ZipCompressedSize               : 13481
+[ZIP]           ZipUncompressedSize             : 438131
+[ZIP]           ZipFileName                     : word/stylesWithEffects.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x5f463fa3
+[ZIP]           ZipCompressedSize               : 960
+[ZIP]           ZipUncompressedSize             : 2535
+[ZIP]           ZipFileName                     : word/settings.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x53e55ae8
+[ZIP]           ZipCompressedSize               : 260
+[ZIP]           ZipUncompressedSize             : 438
+[ZIP]           ZipFileName                     : word/webSettings.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x73a039fb
+[ZIP]           ZipCompressedSize               : 613
+[ZIP]           ZipUncompressedSize             : 2811
+[ZIP]           ZipFileName                     : word/fontTable.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0xb8224194
+[ZIP]           ZipCompressedSize               : 1731
+[ZIP]           ZipUncompressedSize             : 10939
+[ZIP]           ZipFileName                     : word/theme/theme1.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0xd73a809e
+[ZIP]           ZipCompressedSize               : 169
+[ZIP]           ZipUncompressedSize             : 262
+[ZIP]           ZipFileName                     : customXml/item1.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0xd5e5ca3e
+[ZIP]           ZipCompressedSize               : 189
+[ZIP]           ZipUncompressedSize             : 295
+[ZIP]           ZipFileName                     : customXml/_rels/item1.xml.rels
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x4d4cbbb5
+[ZIP]           ZipCompressedSize               : 226
+[ZIP]           ZipUncompressedSize             : 354
+[ZIP]           ZipFileName                     : customXml/itemProps1.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x8987d090
+[ZIP]           ZipCompressedSize               : 880
+[ZIP]           ZipUncompressedSize             : 5513
+[ZIP]           ZipFileName                     : word/numbering.xml
+[ZIP]           ZipRequiredVersion              : 20
+[ZIP]           ZipBitFlag                      : 0
+[ZIP]           ZipCompression                  : Deflated
+[ZIP]           ZipModifyDate                   : 2026:11:19 16:02:44
+[ZIP]           ZipCRC                          : 0x67d6c8a2
+[ZIP]           ZipCompressedSize               : 1466
+[ZIP]           ZipUncompressedSize             : 8324
+[ZIP]           ZipFileName                     : docProps/thumbnail.jpeg
+[XMP-dc]        Title                           : Project Helios Design Specification v3
+[XMP-dc]        Subject                         : Helios
+[XMP-dc]        Creator                         : Helios Project PI
+[XMP-dc]        Description                     : Synthetic lab document
+[XML]           Keywords                        : CONFIDENTIAL; Helios; internal
+[XML]           LastModifiedBy                  : labuser
+[XML]           RevisionNumber                  : 14
+[XML]           CreateDate                      : 2026:10:02 07:15:00Z
+[XML]           ModifyDate                      : 2026:11:19 11:02:44Z
+[XML]           Category                        : 
+[XML]           Template                        : Normal.dotm
+[XML]           TotalEditTime                   : 0
+[XML]           Pages                           : 1
+[XML]           Words                           : 0
+[XML]           Characters                      : 0
+[XML]           Application                     : Microsoft Macintosh Word
+[XML]           DocSecurity                     : None
+[XML]           Lines                           : 0
+[XML]           Paragraphs                      : 0
+[XML]           ScaleCrop                       : No
+[XML]           HeadingPairs                    : Title, 1
+[XML]           TitlesOfParts                   : 
+[XML]           Manager                         : 
+[XML]           Company                         : 
+[XML]           LinksUpToDate                   : No
+[XML]           CharactersWithSpaces            : 0
+[XML]           SharedDoc                       : No
+[XML]           HyperlinkBase                   : 
+[XML]           HyperlinksChanged               : No
+[XML]           AppVersion                      : 14.0000
+======== 05_Recovered_and_Extracted/recovered/EX-01-R1_contents/Helios/docs/Helios_Q3_2026_Results.pdf
+[ExifTool]      ExifToolVersion                 : 12.76
+[System]        FileName                        : Helios_Q3_2026_Results.pdf
+[System]        Directory                       : 05_Recovered_and_Extracted/recovered/EX-01-R1_contents/Helios/docs
+[System]        FileSize                        : 2.1 kB
+[System]        FileModifyDate                  : 2026:11:20 21:30:00+00:00
+[System]        FileAccessDate                  : 2026:11:20 21:30:00+00:00
+[System]        FileInodeChangeDate             : 2026:12:16 18:14:40+00:00
+[System]        FilePermissions                 : -rw-r--r--
+[File]          FileType                        : PDF
+[File]          FileTypeExtension               : pdf
+[File]          MIMEType                        : application/pdf
+[PDF]           PDFVersion                      : 1.3
+[PDF]           Linearized                      : No
+[PDF]           Author                          : Helios Project PI
+[PDF]           CreateDate                      : 2026:10:15 10:20:00+00:00
+[PDF]           Creator                         : Helios report generator
+[PDF]           Keywords                        : CONFIDENTIAL, Helios
+[PDF]           ModifyDate                      : 2026:10:15 10:20:00+00:00
+[PDF]           Producer                        : ReportLab PDF Library - (opensource)
+[PDF]           Subject                         : Helios quarterly results
+[PDF]           Title                           : Project Helios - Q3 2026 Results (CONFIDENTIAL)
+[PDF]           Trapped                         : False
+[PDF]           PageMode                        : UseNone
+[PDF]           PageCount                       : 1
+    3 image files read
+# exit status: 0

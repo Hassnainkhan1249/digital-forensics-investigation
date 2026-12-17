@@ -1,0 +1,13 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) | Run (UTC): 2026-12-16 18:14:41
+# Extraction with icat by inode; only paths within the approved scope were extracted.
+# Out of scope (listed by fls only, NOT opened): home/labuser/Documents/Personal/*
+home/labuser/.bash_history (inode 23) -> EX-01-A1_bash_history.txt  sha256=d37167bfe6de6c25d348f4eecfcec10d15d13a3e8051077e54fc6dff6464b3bc
+var/log/syslog (inode 55) -> EX-01-A2_syslog.txt  sha256=1eb24632da4eca75958bd412c4e4ade8614a859e87e83b0307e5b2ac0737b885
+var/log/kern.log (inode 54) -> EX-01-A3_kern.log.txt  sha256=ef2522c4e2ba708c1afe7cc0945ca0ae67b5a2151a9725a3cd313bc5841df4f2
+var/log/auth.log (inode 53) -> EX-01-A4_auth.log.txt  sha256=145d661196dc8ac3affa2d030644c39ec7479ddc0533d8dc01dbe8706f2a76e3
+home/labuser/.mozilla/firefox/x7k2m9qa.default-release/places.sqlite (inode 32) -> EX-01-A5_places.sqlite  sha256=4e68d5c8e32b3ada87cf6b623308e075fa5be27a4c2626961556d2023d24ef9d
+var/spool/cron/crontabs/labuser (inode 59) -> EX-01-A6_crontab_labuser.txt  sha256=65845d976992e44eb35829e4c55eaa0cc45e65634879ede9e469dbbb3ff76e55
+etc/systemd/timesyncd.conf (inode 19) -> EX-01-A7_timesyncd.conf.txt  sha256=135610233cc38a25637cddb9549d8b117e30a94c48089b278ef2b3b1e819551a
+etc/timezone (inode 20) -> EX-01-A8_timezone.txt  sha256=a331db372041446b57946e7e91234e570ca46ef9bc127c59c7781620aef63869
+etc/passwd (inode 17) -> EX-01-A9_passwd.txt  sha256=1bafac5c3dcaf46673d8c0a1e363a55af99d366903e6bd04155b56773a7c1c18
+home/labuser/.bashrc (inode 24) -> EX-01-A10_bashrc.txt  sha256=94ba616baf90d5b9d3cb51d72e5e05e8dd7e0586464d9eb66a6a9790760c0431

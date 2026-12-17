@@ -1,0 +1,12 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-A5 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:42   Host: isolated forensic lab VM
+# Command: sqlite3 -header -column 05_Recovered_and_Extracted/extracted/EX-01-A5_places.sqlite "SELECT v.id, strftime('%Y-%m-%d %H:%M:%f', v.visit_date/1000000.0, 'unixepoch') AS visit_ws_utc, v.visit_date AS prtime_us, v.visit_type, p.url, p.title FROM moz_historyvisits v JOIN moz_places p ON p.id=v.place_id ORDER BY v.visit_date;"
+# ---------------------------------------------------------------
+id  visit_ws_utc             prtime_us         visit_type  url                                             title                                      
+--  -----------------------  ----------------  ----------  ----------------------------------------------  -------------------------------------------
+1   2026-11-21 10:26:52.000  1795256812000000  1           https://journals.example.org/solar-forecasting  Solar forecasting - Journals Example       
+2   2026-11-23 07:08:58.000  1795417738000000  2           https://news.example.net/                       Example News - Home                        
+3   2026-11-24 09:08:27.000  1795511307000000  1           https://journals.example.org/irradiance-models  Irradiance models review - Journals Example
+4   2026-11-24 09:19:06.004  1795511946004000  2           https://dropzone-share.example/                 DropZone Share - Send large files          
+5   2026-11-24 09:19:35.903  1795511975903000  1           https://dropzone-share.example/f/hx7Q2Lw        ProjectHelios_Archive.zip - DropZone Share 
+# exit status: 0

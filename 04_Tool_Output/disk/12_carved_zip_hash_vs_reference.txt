@@ -1,0 +1,27 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-R1,EX-03c | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:40   Host: isolated forensic lab VM
+# Command: sha256sum 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip; echo 'Reference (EX-03c): a9005dcf10a902e0e0c886d240098195905f94a33d73a8503a39bd9a0717a43c'; [ "$(sha256sum 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip|cut -d' ' -f1)" = 'a9005dcf10a902e0e0c886d240098195905f94a33d73a8503a39bd9a0717a43c' ] && echo 'RESULT: MATCH - carved file is bit-identical to the archived ProjectHelios_Archive.zip' || echo 'RESULT: NO MATCH'; echo; unzip -v 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip; echo; unzip -t 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip
+# ---------------------------------------------------------------
+a9005dcf10a902e0e0c886d240098195905f94a33d73a8503a39bd9a0717a43c  05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip
+Reference (EX-03c): a9005dcf10a902e0e0c886d240098195905f94a33d73a8503a39bd9a0717a43c
+RESULT: MATCH - carved file is bit-identical to the archived ProjectHelios_Archive.zip
+
+Archive:  05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip
+ Length   Method    Size  Cmpr    Date    Time   CRC-32   Name
+--------  ------  ------- ---- ---------- ----- --------  ----
+     259  Defl:N      210  19% 2026-11-20 21:30 85aab2ee  Helios/README_CONFIDENTIAL.txt
+   36712  Stored    36712   0% 2026-11-20 21:30 116ff73b  Helios/docs/Helios_Design_Specification_v3.docx
+    2121  Defl:N     1272  40% 2026-11-20 21:30 6f32130e  Helios/docs/Helios_Q3_2026_Results.pdf
+  359937  Defl:N    93616  74% 2026-11-20 21:30 d02e6a62  Helios/data/sensor_readings_2026Q3.csv
+ 2300000  Stored  2300000   0% 2026-11-20 21:30 ce22143f  Helios/model/helios_weights_v3.bin
+--------          -------  ---                            -------
+ 2699029          2431810  10%                            5 files
+
+Archive:  05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip
+    testing: Helios/README_CONFIDENTIAL.txt   OK
+    testing: Helios/docs/Helios_Design_Specification_v3.docx   OK
+    testing: Helios/docs/Helios_Q3_2026_Results.pdf   OK
+    testing: Helios/data/sensor_readings_2026Q3.csv   OK
+    testing: Helios/model/helios_weights_v3.bin   OK
+No errors detected in compressed data of 05_Recovered_and_Extracted/recovered/EX-01-R1_carved_00000008.zip.
+# exit status: 0

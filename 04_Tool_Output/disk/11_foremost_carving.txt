@@ -1,0 +1,30 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:40   Host: isolated forensic lab VM
+# Command: foremost -v -t zip,pdf,jpg,png,doc -i /tmp/EX-01-W_unalloc.blkls -o /tmp/foremost_out > /dev/null; cat /tmp/foremost_out/audit.txt
+# ---------------------------------------------------------------
+Processing: /tmp/EX-01-W_unalloc.blkls
+|*|
+Foremost version 1.5.7 by Jesse Kornblum, Kris Kendall, and Nick Mikus
+Audit File
+
+Foremost started at Wed Dec 16 18:14:40 2026
+Invocation: foremost -v -t zip,pdf,jpg,png,doc -i /tmp/EX-01-W_unalloc.blkls -o /tmp/foremost_out 
+Output directory: /tmp/foremost_out
+Configuration file: /etc/foremost.conf
+------------------------------------------------------------------
+File: /tmp/EX-01-W_unalloc.blkls
+Start: Wed Dec 16 18:14:40 2026
+Length: 84 MB (88911872 bytes)
+ 
+Num	 Name (bs=512)	       Size	 File Offset	 Comment 
+
+0:	00000008.zip 	       2 MB 	       4096 	 
+Finish: Wed Dec 16 18:14:40 2026
+
+1 FILES EXTRACTED
+	
+zip:= 1
+------------------------------------------------------------------
+
+Foremost finished at Wed Dec 16 18:14:40 2026
+# exit status: 0

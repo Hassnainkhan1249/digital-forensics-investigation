@@ -1,0 +1,7 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:39   Host: isolated forensic lab VM
+# Command: icat -r -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd 27 | wc -c; echo 'Result: UNSUCCESSFUL via metadata - proceed to unallocated-space search.'
+# ---------------------------------------------------------------
+0
+Result: UNSUCCESSFUL via metadata - proceed to unallocated-space search.
+# exit status: 0

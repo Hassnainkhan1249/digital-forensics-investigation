@@ -1,0 +1,7 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:39   Host: isolated forensic lab VM
+# Command: blkls -o 2048 03_Evidence/working/EX-01-W_LAB-WS07_working.dd > /tmp/EX-01-W_unalloc.blkls; ls -l /tmp/EX-01-W_unalloc.blkls; sha256sum /tmp/EX-01-W_unalloc.blkls
+# ---------------------------------------------------------------
+-rw-r--r-- 1 root root 88911872 Dec 16 18:14 /tmp/EX-01-W_unalloc.blkls
+08defffc9e12570e434b08974992658fc03cbfc1508b9f3e181afa81dc5e56b8  /tmp/EX-01-W_unalloc.blkls
+# exit status: 0
