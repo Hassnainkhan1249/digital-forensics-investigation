@@ -1,0 +1,2 @@
+# m h dom mon dow command
+0 * * * * rsync -a /home/labuser/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/ >/dev/null 2>&1

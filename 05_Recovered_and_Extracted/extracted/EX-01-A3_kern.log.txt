@@ -1,0 +1,14 @@
+2026-11-24T14:13:17.204000+05:00 lab-ws07 kernel: usb 2-1: new SuperSpeed USB device number 5 using xhci_hcd
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Manufacturer: Kingston
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Product: DataTraveler 3.0
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: SerialNumber: 60A44C3FAE23F1A0B9C2D7E1
+2026-11-24T14:13:17.238000+05:00 lab-ws07 kernel: usb-storage 2-1:1.0: USB Mass Storage device detected
+2026-11-24T14:13:17.239000+05:00 lab-ws07 kernel: scsi host6: usb-storage 2-1:1.0
+2026-11-24T14:13:18.255000+05:00 lab-ws07 kernel: scsi 6:0:0:0: Direct-Access     Kingston DataTraveler 3.0 PMAP PQ: 0 ANSI: 6
+2026-11-24T14:13:18.266000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] 60620800 512-byte logical blocks: (31.0 GB/28.9 GiB)
+2026-11-24T14:13:18.267000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Write Protect is off
+2026-11-24T14:13:18.292000+05:00 lab-ws07 kernel:  sdb: sdb1
+2026-11-24T14:13:18.293000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Attached SCSI removable disk
+2026-11-24T14:24:17.551000+05:00 lab-ws07 kernel: usb 2-1: USB disconnect, device number 5

@@ -1,0 +1,30 @@
+2026-11-24T13:40:12.000000+05:00 lab-ws07 kernel: Linux version 6.8.0-49-generic (buildd@lcy02-amd64) #49-Ubuntu SMP PREEMPT_DYNAMIC
+2026-11-24T13:40:21.000000+05:00 lab-ws07 systemd-timesyncd[612]: Network configuration changed, trying to establish connection.
+2026-11-24T13:40:24.000000+05:00 lab-ws07 dhclient[701]: DHCPREQUEST for 10.20.30.45 on enp3s0 to 255.255.255.255 port 67 (xid=0x51c09e12)
+2026-11-24T13:40:24.020000+05:00 lab-ws07 dhclient[701]: DHCPACK of 10.20.30.45 from 10.20.30.1 (xid=0x51c09e12)
+2026-11-24T13:40:24.030000+05:00 lab-ws07 dhclient[701]: bound to 10.20.30.45 -- renewal in 1490 seconds.
+2026-11-24T13:40:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+2026-11-24T13:57:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+2026-11-24T14:00:01.112000+05:00 lab-ws07 CRON[2741]: (labuser) CMD (rsync -a /home/labuser/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/ >/dev/null 2>&1)
+2026-11-24T14:05:03.501000+05:00 lab-ws07 dhclient[701]: DHCPREQUEST for 10.20.30.45 on enp3s0 to 10.20.30.1 port 67 (xid=0x3a7f21c4)
+2026-11-24T14:05:03.509000+05:00 lab-ws07 dhclient[701]: DHCPACK of 10.20.30.45 from 10.20.30.1 (xid=0x3a7f21c4)
+2026-11-24T14:05:03.510000+05:00 lab-ws07 dhclient[701]: bound to 10.20.30.45 -- renewal in 1512 seconds.
+2026-11-24T14:13:17.204000+05:00 lab-ws07 kernel: usb 2-1: new SuperSpeed USB device number 5 using xhci_hcd
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Manufacturer: Kingston
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device found, idVendor=0951, idProduct=1666, bcdDevice= 1.10
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: Product: DataTraveler 3.0
+2026-11-24T14:13:17.225000+05:00 lab-ws07 kernel: usb 2-1: SerialNumber: 60A44C3FAE23F1A0B9C2D7E1
+2026-11-24T14:13:17.238000+05:00 lab-ws07 kernel: usb-storage 2-1:1.0: USB Mass Storage device detected
+2026-11-24T14:13:17.239000+05:00 lab-ws07 kernel: scsi host6: usb-storage 2-1:1.0
+2026-11-24T14:13:18.255000+05:00 lab-ws07 kernel: scsi 6:0:0:0: Direct-Access     Kingston DataTraveler 3.0 PMAP PQ: 0 ANSI: 6
+2026-11-24T14:13:18.266000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] 60620800 512-byte logical blocks: (31.0 GB/28.9 GiB)
+2026-11-24T14:13:18.267000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Write Protect is off
+2026-11-24T14:13:18.292000+05:00 lab-ws07 kernel:  sdb: sdb1
+2026-11-24T14:13:18.293000+05:00 lab-ws07 kernel: sd 6:0:0:0: [sdb] Attached SCSI removable disk
+2026-11-24T14:13:19.118000+05:00 lab-ws07 udisksd[905]: Mounted /dev/sdb1 at /media/labuser/KINGSTON on behalf of uid 1000
+2026-11-24T14:14:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+2026-11-24T14:23:18.400000+05:00 lab-ws07 udisksd[905]: Unmounted /dev/sdb1 on behalf of uid 1000
+2026-11-24T14:24:17.551000+05:00 lab-ws07 kernel: usb 2-1: USB disconnect, device number 5
+2026-11-24T14:27:17.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).
+2026-11-24T14:31:52.000000+05:00 lab-ws07 systemd-timesyncd[612]: Timed out waiting for reply from 10.20.1.1:123 (10.20.1.1).

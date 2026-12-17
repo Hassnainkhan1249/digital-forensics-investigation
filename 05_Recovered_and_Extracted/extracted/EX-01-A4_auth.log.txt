@@ -1,0 +1,10 @@
+2026-11-21T15:05:27.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+2026-11-21T18:36:52.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+2026-11-22T09:16:59.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+2026-11-22T12:51:18.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+2026-11-23T11:56:42.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+2026-11-23T16:09:05.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+2026-11-24T13:47:49.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session opened for user labuser(uid=1000) by (uid=0)
+2026-11-24T13:47:49.200000+05:00 lab-ws07 systemd-logind[598]: New session 3 of user labuser.
+2026-11-24T14:26:37.000000+05:00 lab-ws07 gdm-password]: pam_unix(gdm-password:session): session closed for user labuser
+2026-11-24T14:26:37.100000+05:00 lab-ws07 systemd-logind[598]: Session 3 logged out. Waiting for processes to exit.

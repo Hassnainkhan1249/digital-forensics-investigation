@@ -1,0 +1,26 @@
+#1795256358
+cd ~/Projects/Helios && python3 src/helios_model.py
+#1795256449
+git status
+#1795417317
+ls ~/Downloads
+#1795417531
+rsync -a ~/Projects/Helios/ labsync@research-share.lab.internal:/srv/helios/
+#1795511637
+ls -la ~/Projects/Helios/
+#1795511652
+lsblk
+#1795511692
+cp ~/Projects/Helios/ProjectHelios_Archive.zip /media/labuser/KINGSTON/
+#1795511727
+sync
+#1795511739
+ls -la /media/labuser/KINGSTON/
+#1795512169
+rm -f ~/Projects/Helios/ProjectHelios_Archive.zip
+#1795512176
+rm -f ~/.local/share/recently-used.xbel
+#1795512198
+udisksctl unmount -b /dev/sdb1
+#1795512271
+exit
