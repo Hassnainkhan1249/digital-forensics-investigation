@@ -1,0 +1,7 @@
+*.dd
+03_Evidence/working/
+08_Scripts/scenario_builder/out/
+08_Scripts/scenario_builder/work/
+08_Scripts/scenario_builder/rootfs/
+__pycache__/
+.DS_Store
