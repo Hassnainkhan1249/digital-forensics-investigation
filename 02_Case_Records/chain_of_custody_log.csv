@@ -1,0 +1,10 @@
+#,Date/time (PKT),Item(s),Action,Released by,Received by,Purpose/location
+1,2026-11-25 11:30,EX-02,Exported from NETSENSOR-02 (simulated collection),Network team,Fatima (B23F0001CS038),Sealed media to investigator
+2,2026-11-25 11:30,EX-03,Records supplied and signed (simulated),Lab Manager,Fatima (B23F0001CS038),Case file
+3,2026-11-25 12:10,EX-01,Image received after IT shutdown (simulated),IT (provider),Fatima (B23F0001CS038),Evidence store 03_Evidence/original
+4,2026-12-16 23:14:36,EX-01..EX-03,Read-only; SHA-256 + hashdeep on receipt,Fatima (B23F0001CS038),Fatima (B23F0001CS038),Integrity baseline
+5,2026-12-16 23:14:37,EX-01 -> EX-01-W,"dcfldd working copy, hash verified",Fatima (B23F0001CS038),Fatima (B23F0001CS038),Disk examination
+6,2026-12-16 23:14:38,EX-02 -> EX-02-W,"dcfldd working copy, hash verified",Fatima (B23F0001CS038),Fatima (B23F0001CS038),Network examination
+7,2026-12-16 23:14:40,"EX-01-R1, R2, A1-A10",Derived items created and hashed,Fatima (B23F0001CS038),Fatima (B23F0001CS038),05_Recovered_and_Extracted
+8,2026-12-16 23:14:48,"EX-01-W, EX-02-W",Post-examination re-hash (unchanged),Fatima (B23F0001CS038),Fatima (B23F0001CS038),Evidence store
+9,2026-12-16,All (copies),Packaged into submission ZIP,Fatima (B23F0001CS038),Instructor (Dr. Usama Arshad),Assessment
