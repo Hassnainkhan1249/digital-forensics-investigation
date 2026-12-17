@@ -1,0 +1,8 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:37   Host: isolated forensic lab VM
+# Command: dcfldd if=03_Evidence/original/EX-01_LAB-WS07_disk.dd of=03_Evidence/working/EX-01-W_LAB-WS07_working.dd bs=4096 hash=sha256 hashwindow=0 hashlog=03_Evidence/hash_records/dcfldd_EX-01_sha256.log hashconv=after conv=noerror,sync statusinterval=4096
+# ---------------------------------------------------------------
+4096 blocks (16Mb) written.8192 blocks (32Mb) written.12288 blocks (48Mb) written.16384 blocks (64Mb) written.20480 blocks (80Mb) written.24576 blocks (96Mb) written.
+24576+0 records in
+24576+0 records out
+# exit status: 0

@@ -1,0 +1,8 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-02 | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:38   Host: isolated forensic lab VM
+# Command: dcfldd if=03_Evidence/original/EX-02_netsensor_capture.pcap of=03_Evidence/working/EX-02-W_netsensor_working.pcap bs=4096 hash=sha256 hashwindow=0 hashlog=03_Evidence/hash_records/dcfldd_EX-02_sha256.log
+# ---------------------------------------------------------------
+256 blocks (1Mb) written.512 blocks (2Mb) written.
+690+1 records in
+690+1 records out
+# exit status: 0

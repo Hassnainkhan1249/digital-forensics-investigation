@@ -1,0 +1,13 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W,EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:38   Host: isolated forensic lab VM
+# Command: cd 03_Evidence/working && cp ../hash_records/hashdeep_known_EX-01_EX-02.txt /tmp/known.txt && sed -i 's#EX-01_LAB-WS07_disk.dd#EX-01-W_LAB-WS07_working.dd#; s#EX-02_netsensor_capture.pcap#EX-02-W_netsensor_working.pcap#' /tmp/known.txt && hashdeep -c sha256 -b -a -vv -k /tmp/known.txt EX-01-W_LAB-WS07_working.dd EX-02-W_netsensor_working.pcap
+# ---------------------------------------------------------------
+hashdeep: Audit passed
+   Input files examined: 0
+  Known files expecting: 0
+          Files matched: 2
+Files partially matched: 0
+            Files moved: 0
+        New files found: 0
+  Known files not found: 0
+# exit status: 0

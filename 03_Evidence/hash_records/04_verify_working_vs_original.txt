@@ -1,0 +1,12 @@
+# Case: CCP-DF-2026-01 | Exhibit: EX-01-W,EX-02-W | Examiner: Fatima (B23F0001CS038) - sole investigator
+# Run (UTC): 2026-12-16 18:14:38   Host: isolated forensic lab VM
+# Command: sha256sum 03_Evidence/original/EX-01_LAB-WS07_disk.dd 03_Evidence/working/EX-01-W_LAB-WS07_working.dd 03_Evidence/original/EX-02_netsensor_capture.pcap 03_Evidence/working/EX-02-W_netsensor_working.pcap; echo; for p in '03_Evidence/original/EX-01_LAB-WS07_disk.dd 03_Evidence/working/EX-01-W_LAB-WS07_working.dd' '03_Evidence/original/EX-02_netsensor_capture.pcap 03_Evidence/working/EX-02-W_netsensor_working.pcap'; do set -- $p; a=$(sha256sum $1|cut -d' ' -f1); b=$(sha256sum $2|cut -d' ' -f1); [ "$a" = "$b" ] && echo "MATCH  $2" || echo "MISMATCH $2"; done
+# ---------------------------------------------------------------
+0f4628251cd103fe47598673eed984ec9f9b4909d1ff430ec11d83e948d350bf  03_Evidence/original/EX-01_LAB-WS07_disk.dd
+0f4628251cd103fe47598673eed984ec9f9b4909d1ff430ec11d83e948d350bf  03_Evidence/working/EX-01-W_LAB-WS07_working.dd
+10da3fb6536a10664c05fa5185544b672680116dbc41fc3d46027a2bb38f7204  03_Evidence/original/EX-02_netsensor_capture.pcap
+10da3fb6536a10664c05fa5185544b672680116dbc41fc3d46027a2bb38f7204  03_Evidence/working/EX-02-W_netsensor_working.pcap
+
+MATCH  03_Evidence/working/EX-01-W_LAB-WS07_working.dd
+MATCH  03_Evidence/working/EX-02-W_netsensor_working.pcap
+# exit status: 0

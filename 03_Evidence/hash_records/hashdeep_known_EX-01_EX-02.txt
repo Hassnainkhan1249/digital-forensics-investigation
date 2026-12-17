@@ -1,0 +1,7 @@
+%%%% HASHDEEP-1.0
+%%%% size,sha256,filename
+## Invoked from: /cases/CCP_DigitalForensics_Fatima/03_Evidence/original
+## # hashdeep -c sha256 -b EX-01_LAB-WS07_disk.dd EX-02_netsensor_capture.pcap
+## 
+2827504,10da3fb6536a10664c05fa5185544b672680116dbc41fc3d46027a2bb38f7204,EX-02_netsensor_capture.pcap
+100663296,0f4628251cd103fe47598673eed984ec9f9b4909d1ff430ec11d83e948d350bf,EX-01_LAB-WS07_disk.dd
