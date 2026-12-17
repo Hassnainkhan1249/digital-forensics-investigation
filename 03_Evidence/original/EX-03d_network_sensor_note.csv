@@ -1,0 +1,7 @@
+Field,Value
+Sensor,NETSENSOR-02 (SPAN of lab access switch uplink)
+Clock source,University stratum-2 NTP; chronyc offset at export +0.003 s
+Capture filter,host 10.20.30.45 (LAB-WS07)
+Window exported,2026-11-24 08:50:00 - 09:40:00 UTC
+Exported by,"Network team (on-call engineer), 2026-11-25"
+Workstation network,"LAB-WS07 = 10.20.30.45, MAC 3c:52:82:4a:91:07; DNS 10.20.1.53; NTP 10.20.1.1"

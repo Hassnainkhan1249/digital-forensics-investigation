@@ -1,0 +1,5 @@
+Asset tag,Make / model,Serial number,Encrypted,Assigned to,Status
+LAB-USB-01,Kingston IronKey D300S 32GB,0019E0A1B2C3D4E5,Yes (AES-256 HW),Helios PI,Active
+LAB-USB-02,Kingston IronKey D300S 32GB,0019E0A1B2C3D4F1,Yes (AES-256 HW),Researcher A,Active
+LAB-USB-03,Kingston IronKey D300S 32GB,0019E0A1B2C3D502,Yes (AES-256 HW),Researcher B,Active
+LAB-USB-04,SanDisk Extreme PRO 64GB,4C530001221005117283,No,Lab equipment pool,Retired 2026-06

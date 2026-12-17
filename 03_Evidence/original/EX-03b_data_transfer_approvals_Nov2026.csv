@@ -1,0 +1,5 @@
+Ref,Date,Project,Data set,Destination / channel,Approved by,Decision
+DT-2026-031,2026-11-05,Atlas,Survey extract,Partner univ. via SFTP,Lab manager,Approved
+DT-2026-032,2026-11-13,Helios,Q3 summary slides,Funding agency portal,Helios PI,Approved
+DT-2026-033,2026-11-20,Helios,Full archive,External reviewer (requested),Helios PI,Declined - archive frozen
+DT-2026-034,2026-11-23,Orion,Sensor data,research-share.lab.internal,Lab manager,Approved
